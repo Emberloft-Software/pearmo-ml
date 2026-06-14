@@ -1,9 +1,9 @@
-fastapi==0.111.0
-uvicorn==0.29.0
-transformers==4.41.0
-torch==2.3.0
+fastapi==0.115.0
+uvicorn==0.32.0
+transformers==4.47.0
+torch==2.5.1
 sentencepiece==0.2.0
-scikit-learn==1.4.2
+scikit-learn==1.5.2
 numpy==1.26.4
-supabase==2.4.6
+supabase==2.10.0
 python-dotenv==1.0.1
